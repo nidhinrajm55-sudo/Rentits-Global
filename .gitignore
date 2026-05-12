@@ -1,0 +1,53 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+
+# Next.js
+.next/
+out/
+dist/
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Build artifacts
+build/
+coverage/
+
+# Editor directories
+.vscode/
+.idea/
+
+# uploads and large files
+uploads/
+uploads/**
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.dmg
+*.iso
+
+# Misc
+*.pdf
+*.docx
+*.pptx
+*.key
+*.exe
